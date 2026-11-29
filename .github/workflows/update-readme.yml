@@ -11,7 +11,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
 
@@ -30,6 +30,12 @@ jobs:
         env:
           HENRIKDEV_API_KEY: ${{ secrets.HENRIKDEV_API_KEY }}
           VALORANT_RIOT_ID: ${{ vars.VALORANT_RIOT_ID || secrets.VALORANT_RIOT_ID }}
+
+      - name: Refresh neofetch card
+        run: python scripts/neofetch_card.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
 
       - name: Commit if changed
         run: |

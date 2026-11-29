@@ -1,6 +1,9 @@
-# Ahsan Hafeez
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg">
+  <img src="assets/neofetch-light.svg" alt="Ahsan Hafeez: full-stack engineer. OS, languages, hobbies, contact and live GitHub stats." width="100%">
+</picture>
 
-[LinkedIn](https://www.linkedin.com/in/ahsan-hafeez-116943278/) · Karachi
+[LinkedIn](https://www.linkedin.com/in/ahsan-hafeez-116943278/) · [Discord](https://discord.com/users/458958933336391680) · [Email](mailto:ahsanhafeez506@gmail.com)
 
 Full-stack engineer. I build APIs in Python (FastAPI) and frontends in
 TypeScript (React, Next.js), and lately I've been writing a lot of Rust.
