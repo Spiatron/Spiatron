@@ -29,7 +29,7 @@ jobs:
         run: python scripts/update_valorant.py
         env:
           HENRIKDEV_API_KEY: ${{ secrets.HENRIKDEV_API_KEY }}
-          VALORANT_RIOT_ID: ${{ vars.VALORANT_RIOT_ID }}
+          VALORANT_RIOT_ID: ${{ vars.VALORANT_RIOT_ID || secrets.VALORANT_RIOT_ID }}
 
       - name: Commit if changed
         run: |
