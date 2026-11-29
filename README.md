@@ -26,9 +26,7 @@ through a webcam (Python, MediaPipe, OpenCV).
 
 ### Off the clock
 
-<!-- VALO:START -->
-<img src="https://cdn.simpleicons.org/valorant/FF4655" alt="" width="14" height="14" /> **Valorant** · Gold 1 · peak Gold 3 · Duelist: Jett / Reyna / Iso · last 5: `W L W W L` · K/D 1.23
-<!-- VALO:END -->
+<img src="assets/valorant-card.svg" alt="Valorant stats: rank, peak, K/D, headshot %, ADR and last 5 matches" width="100%" />
 
 <sub>Pulled daily from the same API my [PlaySync](https://github.com/Spiatron/PlaySync) bot uses.</sub>
 

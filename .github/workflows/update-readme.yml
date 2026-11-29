@@ -25,7 +25,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
 
-      - name: Refresh Valorant line
+      - name: Refresh Valorant card
         run: python scripts/update_valorant.py
         env:
           HENRIKDEV_API_KEY: ${{ secrets.HENRIKDEV_API_KEY }}
@@ -33,8 +33,9 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if git diff --quiet README.md; then exit 0; fi
+          git add README.md assets
+          if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update README activity"
+          git commit -m "Update README activity"
           git push
