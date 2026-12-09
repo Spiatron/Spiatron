@@ -53,7 +53,7 @@ text,tspan{font-family:'JBM',Consolas,monospace;white-space:pre;font-variant-lig
 <text x="425" y="30">
 <tspan x="425" y="30"><tspan class="text">ahsan@spiatron</tspan><tspan class="text"> —————————————————————————————————————————————</tspan></tspan>
 <tspan x="425" y="50"><tspan class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="text">:</tspan><tspan class="dots"> .......... </tspan><tspan class="value">Windows 11, Ubuntu Linux, iOS 26, Android 14</tspan></tspan>
-<tspan x="425" y="70"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">:</tspan><tspan class="dots"> ....................... </tspan><tspan class="value">24 years, 8 months, 18 days</tspan></tspan>
+<tspan x="425" y="70"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">:</tspan><tspan class="dots"> ....................... </tspan><tspan class="value">24 years, 8 months, 19 days</tspan></tspan>
 <tspan x="425" y="90"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan><tspan class="text">:</tspan><tspan class="dots"> ............................... </tspan><tspan class="value">Full-Stack Engineer</tspan></tspan>
 <tspan x="425" y="110"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan><tspan class="text">:</tspan><tspan class="dots"> .............................................. </tspan><tspan class="value">VS Code</tspan></tspan>
 <tspan x="425" y="130"><tspan class="dots">.</tspan></tspan>
@@ -74,7 +74,7 @@ text,tspan{font-family:'JBM',Consolas,monospace;white-space:pre;font-variant-lig
 <tspan x="425" y="430"><tspan class="dots">.</tspan></tspan>
 <tspan x="425" y="450"><tspan class="text">- GitHub Stats </tspan><tspan class="text">—————————————————————————————————————————————</tspan></tspan>
 <tspan x="425" y="470"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="text">: </tspan><tspan class="value">17 {Contributed: 0}      </tspan><tspan class="dots">| </tspan><tspan class="key">Stars</tspan><tspan class="text">: </tspan><tspan class="value">3</tspan></tspan>
-<tspan x="425" y="490"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan><tspan class="text">: </tspan><tspan class="value">562                    </tspan><tspan class="dots">| </tspan><tspan class="key">Followers</tspan><tspan class="text">: </tspan><tspan class="value">12</tspan></tspan>
+<tspan x="425" y="490"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan><tspan class="text">: </tspan><tspan class="value">562                    </tspan><tspan class="dots">| </tspan><tspan class="key">Followers</tspan><tspan class="text">: </tspan><tspan class="value">13</tspan></tspan>
 <tspan x="425" y="510"><tspan class="dots">. </tspan><tspan class="key">Lines of Code on GitHub</tspan><tspan class="text">: </tspan><tspan class="value">93,596</tspan><tspan class="text"> ( </tspan><tspan class="add">102,275++</tspan><tspan class="text">, </tspan><tspan class="dele">8,679--</tspan><tspan class="text"> )</tspan></tspan>
 </text>
 <rect class="cur" x="425" y="518" width="9" height="16" fill="#c9d1d9"/>
