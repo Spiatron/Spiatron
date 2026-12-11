@@ -33,13 +33,13 @@
 <text x="346" y="48" class="t" font-size="26" fill="#ece8e1">SPIATRON<tspan fill="#8b949e" font-size="18">#1111</tspan></text>
 <text x="346" y="72" class="m" font-size="13" fill="#ff4655" letter-spacing="2">DUELIST · JETT / REYNA / ISO</text>
 <text x="290" y="108" class="m lab">K/D</text>
-<text x="290" y="144" class="t val">1.11</text>
+<text x="290" y="144" class="t val">1.14</text>
 <text x="420" y="108" class="m lab">HS%</text>
 <text x="420" y="144" class="t val">18%</text>
 <text x="550" y="108" class="m lab">ADR</text>
-<text x="550" y="144" class="t val">153</text>
+<text x="550" y="144" class="t val">135</text>
 <text x="680" y="108" class="m lab">WIN RATE</text>
-<text x="680" y="144" class="t val">60%</text>
+<text x="680" y="144" class="t val">67%</text>
 <text x="290" y="196" class="m lab">LAST 5</text>
 <rect class="pop" style="animation-delay:0.5s" x="290" y="206" width="34" height="30" rx="3" fill="#3fb950"/>
 <text x="307" y="227" text-anchor="middle" class="t" font-size="16" fill="#0f1923">W</text>
@@ -52,7 +52,7 @@
 <rect class="pop" style="animation-delay:0.9s" x="458" y="206" width="34" height="30" rx="3" fill="#ff4655"/>
 <text x="475" y="227" text-anchor="middle" class="t" font-size="16" fill="#0f1923">L</text>
 <text x="520" y="196" class="m lab">LAST GAME</text>
-<text x="520" y="222" class="t" font-size="18" fill="#ece8e1">Lotus · Neon · 13–11</text>
-<text x="520" y="242" class="m" font-size="12" fill="#3fb950">+18 RR · 17/18/4</text>
+<text x="520" y="222" class="t" font-size="18" fill="#ece8e1">Ascent · KAY/O · 23–1</text>
+<text x="520" y="242" class="m" font-size="12" fill="#3fb950">+18 RR · 23/16/2</text>
 <text x="870" y="248" text-anchor="end" class="m" font-size="10" fill="#8b949e">updated daily</text>
 </svg>
